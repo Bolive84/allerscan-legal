@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AllerScan</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           max-width: 680px; margin: 0 auto; padding: 24px 16px;
+           color: #111; line-height: 1.6; font-size: 16px; }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+    h2 { font-size: 18px; font-weight: 600; margin-top: 32px; margin-bottom: 8px; }
+    p, ul { margin: 0 0 16px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    a { color: #3B82F6; }
+    .updated { color: #666; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: April 2026</p>
+
+  <h2>Introduction</h2>
+  <p>
+    AllerScan is a barcode scanner app that helps users identify allergens in food products
+    using data from Open Food Facts. AllerScan is local-first — the app works fully without
+    creating an account. Your allergen profile and scan history stay on your device unless
+    you choose to sign in and enable cloud sync.
+  </p>
+
+  <h2>What We Collect</h2>
+  <ul>
+    <li>
+      <strong>Email Address</strong> — collected when you create an account via Supabase
+      authentication. Used solely for account management and sign-in. We do not use your
+      email for marketing.
+    </li>
+    <li>
+      <strong>Scan History</strong> — if you sign in, your barcode scan history is synced
+      to the cloud (Supabase database) for cross-device access. Without an account, scan
+      history stays on your device only and is never sent to our servers.
+    </li>
+    <li>
+      <strong>Crash Data</strong> — anonymous crash reports are collected via Sentry to help
+      us fix bugs. No personal information is attached to crash reports. We do not call
+      Sentry.setUser() — your identity is never linked to a crash report.
+    </li>
+    <li>
+      <strong>Device Information</strong> — standard iOS metadata (device model, OS version)
+      is included in crash reports only. This information is not linked to your account or
+      used for any other purpose.
+    </li>
+  </ul>
+
+  <h2>What We Do Not Collect</h2>
+  <p>
+    We do not collect your location, contacts, browsing history, search history, purchases,
+    financial information, health or fitness data, photos, or advertising identifiers.
+  </p>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li>
+      <strong>Supabase</strong> (<a href="https://supabase.com" target="_blank" rel="noopener noreferrer">supabase.com</a>)
+      — provides authentication and cloud database. Your email and synced scan history are
+      stored on Supabase servers. Supabase is GDPR-compliant and operates infrastructure
+      in the EU region.
+    </li>
+    <li>
+      <strong>Open Food Facts</strong> (<a href="https://openfoodfacts.org" target="_blank" rel="noopener noreferrer">openfoodfacts.org</a>)
+      — provides product and allergen data. When you scan a barcode, the barcode number is
+      sent to Open Food Facts to retrieve product information. No personal data is sent to
+      Open Food Facts.
+    </li>
+    <li>
+      <strong>Sentry</strong> (<a href="https://sentry.io" target="_blank" rel="noopener noreferrer">sentry.io</a>)
+      — provides anonymous crash reporting. Crash data includes stack traces and device
+      metadata but no user identifiers or personal information.
+    </li>
+  </ul>
+
+  <h2>Your Rights</h2>
+  <p>
+    You can request access to your data by contacting us at
+    <a href="mailto:contact@allerscan.app">contact@allerscan.app</a>.
+  </p>
+  <p>
+    You can delete all cloud data by deleting your account within the app. This permanently
+    removes your email address and synced scan history from our servers.
+  </p>
+  <p>
+    On-device data (your allergen profile and local scan history) can be cleared using the
+    "Reset Profile" option in the app settings. Uninstalling the app also removes all
+    on-device data.
+  </p>
+  <p>
+    If you are in the European Union, you have rights under the GDPR including the right to
+    access, rectify, erase, and port your personal data. You also have the right to object
+    to processing and to lodge a complaint with your local supervisory authority.
+  </p>
+
+  <h2>Data Retention</h2>
+  <ul>
+    <li>
+      <strong>Scan history</strong> is retained until you delete your account. Deleting your
+      account permanently removes all cloud-stored scan history.
+    </li>
+    <li>
+      <strong>Crash data</strong> is retained per Sentry's default retention policy
+      (90 days). No personally identifiable information is included in crash reports.
+    </li>
+    <li>
+      <strong>On-device data</strong> persists until you uninstall the app or use the reset
+      function in the app. It is never transmitted to our servers without your explicit
+      sign-in action.
+    </li>
+  </ul>
+
+  <h2>Local-First Architecture</h2>
+  <p>
+    Your allergen profile and scan history work without an account and remain on your device.
+    Cloud sync is opt-in and requires signing in. You can use AllerScan fully without sharing
+    any personal data with our servers.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions about this privacy policy, contact us at
+    <a href="mailto:contact@allerscan.app">contact@allerscan.app</a>.
+  </p>
+
+</body>
+</html>
